@@ -1,0 +1,1 @@
+The original School_Library_V4 desktop project is intentionally not modified. This repository is the separate Android companion port.
