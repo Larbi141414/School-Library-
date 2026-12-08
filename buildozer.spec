@@ -11,6 +11,7 @@ fullscreen = 0
 android.minapi = 24
 android.api = 35
 android.archs = arm64-v8a, armeabi-v7a
+icon.filename = %(source.dir)s/assets/School_Library_V1_Icon.ico
 p4a.branch = develop
 android.accept_sdk_license = True
 android.permissions =
